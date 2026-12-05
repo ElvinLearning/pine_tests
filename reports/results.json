@@ -1,9 +1,9 @@
 {
-  "version": "2026-11-28 21:46 UTC",
+  "version": "2026-12-05 21:56 UTC",
   "data": {
     "file": "nq_merged.parquet",
     "first": "2025-01-01 18:00:00-05:00",
-    "last": "2026-11-27 12:55:00-05:00",
+    "last": "2026-12-04 16:55:00-05:00",
     "split": "2025-10-01 18:00:00-04:00",
     "chart_tf_min": 5
   },
@@ -64,27 +64,27 @@
   },
   "out_of_sample": {
     "label": "out-of-sample",
-    "n": 25,
-    "net": 6797.0,
-    "pf": 2.909001544726864,
-    "win": 0.4,
-    "expR": 1.271056988734306,
-    "sqn": 1.0325282977117585,
+    "n": 27,
+    "net": 6771.0,
+    "pf": 2.8800499791753436,
+    "win": 0.4074074074074074,
+    "expR": 1.1467630895657914,
+    "sqn": 1.0052416144326126,
     "maxdd": 1149.5
   },
   "funnel": {
-    "bos_long_no_imbalance": 1815,
-    "zone_long": 994,
-    "tap": 1162,
-    "zone_short": 830,
-    "bos_short_no_imbalance": 1504,
+    "bos_long_no_imbalance": 1803,
+    "zone_long": 997,
+    "tap": 1171,
+    "zone_short": 838,
+    "bos_short_no_imbalance": 1512,
     "plan_equal_hl_golden_rule": 428,
-    "ctx_pullback_too_aggressive": 3033,
-    "kill_momentum_candle": 106,
-    "ctx_htf_not_clean": 787,
-    "kill_htf_flip": 106,
-    "plan_stop_too_wide_or_no_daily_room": 64,
-    "kill_age": 11
+    "ctx_pullback_too_aggressive": 2967,
+    "kill_momentum_candle": 105,
+    "ctx_htf_not_clean": 773,
+    "kill_htf_flip": 103,
+    "plan_stop_too_wide_or_no_daily_room": 78,
+    "kill_age": 10
   },
   "daily_risk": {
     "in_sample": {
@@ -98,7 +98,7 @@
     "out_of_sample": {
       "worst_day": -303.0,
       "worst_day_pct": -0.606,
-      "days_traded": 25,
+      "days_traded": 27,
       "days_le_minus_1000": 0,
       "days_le_minus_4pct": 0,
       "max_losing_streak_days": 4
@@ -119,9 +119,9 @@
       "sweep": false,
       "is_n": 43,
       "is_sqn": 2.68,
-      "oos_n": 25,
-      "oos_net": 6797,
-      "oos_expR": 1.271
+      "oos_n": 27,
+      "oos_net": 6771,
+      "oos_expR": 1.147
     },
     {
       "model": "limit/fixed",
@@ -137,9 +137,9 @@
       "sweep": false,
       "is_n": 50,
       "is_sqn": 2.4,
-      "oos_n": 36,
-      "oos_net": 8410,
-      "oos_expR": 1.06
+      "oos_n": 38,
+      "oos_net": 3336,
+      "oos_expR": 0.97
     },
     {
       "model": "limit/fixed",
@@ -155,9 +155,9 @@
       "sweep": false,
       "is_n": 42,
       "is_sqn": 2.36,
-      "oos_n": 23,
-      "oos_net": 7232,
-      "oos_expR": 1.406
+      "oos_n": 25,
+      "oos_net": 6886,
+      "oos_expR": 1.241
     },
     {
       "model": "limit/fixed",
@@ -173,9 +173,9 @@
       "sweep": false,
       "is_n": 72,
       "is_sqn": 2.34,
-      "oos_n": 45,
-      "oos_net": 2638,
-      "oos_expR": 0.741
+      "oos_n": 46,
+      "oos_net": 7807,
+      "oos_expR": 0.729
     },
     {
       "model": "limit/fixed",
@@ -191,9 +191,9 @@
       "sweep": false,
       "is_n": 51,
       "is_sqn": 2.22,
-      "oos_n": 36,
-      "oos_net": 8242,
-      "oos_expR": 0.981
+      "oos_n": 38,
+      "oos_net": 3238,
+      "oos_expR": 0.908
     },
     {
       "model": "limit/fixed",
@@ -209,9 +209,9 @@
       "sweep": false,
       "is_n": 42,
       "is_sqn": 2.22,
-      "oos_n": 24,
-      "oos_net": 7190,
-      "oos_expR": 1.494
+      "oos_n": 25,
+      "oos_net": 6777,
+      "oos_expR": 1.341
     },
     {
       "model": "limit/fixed",
@@ -227,9 +227,9 @@
       "sweep": false,
       "is_n": 50,
       "is_sqn": 2.2,
-      "oos_n": 35,
-      "oos_net": 9985,
-      "oos_expR": 1.13
+      "oos_n": 36,
+      "oos_net": 9576,
+      "oos_expR": 1.034
     },
     {
       "model": "limit/fixed",
@@ -245,9 +245,9 @@
       "sweep": false,
       "is_n": 71,
       "is_sqn": 2.15,
-      "oos_n": 45,
-      "oos_net": 8220,
-      "oos_expR": 0.826
+      "oos_n": 46,
+      "oos_net": 8038,
+      "oos_expR": 0.801
     },
     {
       "model": "limit/fixed",
@@ -263,9 +263,9 @@
       "sweep": true,
       "is_n": 79,
       "is_sqn": 2.05,
-      "oos_n": 56,
-      "oos_net": 11164,
-      "oos_expR": 0.851
+      "oos_n": 57,
+      "oos_net": 11097,
+      "oos_expR": 0.825
     },
     {
       "model": "limit/fixed",
@@ -282,8 +282,8 @@
       "is_n": 71,
       "is_sqn": 2.01,
       "oos_n": 45,
-      "oos_net": 9596,
-      "oos_expR": 0.836
+      "oos_net": 8710,
+      "oos_expR": 0.807
     }
   ],
   "coin_flip": {
@@ -293,7 +293,7 @@
       "runs_a": 10000,
       "runs_b": 2000
     },
-    "n": 25,
+    "n": 27,
     "verdict": "FAIL (too few trades to prove an edge)",
     "checks": {
       "trades >= 30": false,
@@ -301,20 +301,20 @@
       "beats coin-flip direction (p < 0.05)": false,
       "beats coin-flip timing (p < 0.05)": false
     },
-    "net": 6797.0,
-    "actual_expR": 1.271056988734306,
-    "resim_expR": 0.10675429246824553,
-    "p_direction": 0.2798,
-    "p_timing": 0.2905,
+    "net": 6771.0,
+    "actual_expR": 1.1467630895657914,
+    "resim_expR": 0.06619779670706856,
+    "p_direction": 0.2308,
+    "p_timing": 0.3285,
     "a_pctl": {
-      "p50": -0.02160501132969061,
-      "p95": 0.3477728276063536
+      "p50": -0.08305915098521348,
+      "p95": 0.2840146817195013
     },
     "b_pctl": {
-      "p50": -0.034933317625859335,
-      "p95": 0.4044927108740437
+      "p50": -0.03733657923702614,
+      "p95": 0.3735199417948921
     },
-    "win_rate": 0.4
+    "win_rate": 0.4074074074074074
   },
   "prop_eval": {
     "in_sample": {
@@ -347,11 +347,11 @@
     },
     "out_of_sample_no_consistency": {
       "evals": 196,
-      "passed": 176,
+      "passed": 171,
       "failed": 0,
-      "unresolved": 20,
+      "unresolved": 25,
       "pass_rate_resolved": 1.0,
-      "median_days_to_pass": 88.5,
+      "median_days_to_pass": 86.0,
       "rules": {
         "start": 50000.0,
         "profit_target": 3000.0,
@@ -361,5 +361,5 @@
     }
   },
   "grid_size": 1296,
-  "runtime_s": 216.2
+  "runtime_s": 245.5
 }
