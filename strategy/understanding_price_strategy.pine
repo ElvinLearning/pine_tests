@@ -34,9 +34,9 @@ strategy("Structure S/D Day Bot", shorttitle = "SD Day Bot", overlay = true,
      max_boxes_count = 50, max_labels_count = 200)
 
 // ==== AUTO-PARAMS START (written by backtest/update_pine.py - do not edit by hand) ====
-const string AP_VERSION = "2026-12-13 05:42 UTC"
+const string AP_VERSION = "2026-12-19 18:28 UTC"
 const string AP_GATE = "FAIL (too few trades to prove an edge)"
-const string AP_OOS = "OOS n=28 net=$7,216 PF=3.00 expR=1.18 p_dir=0.175 p_time=0.234"
+const string AP_OOS = "OOS n=28 net=$7,228 PF=2.90 expR=1.18 p_dir=0.112 p_time=0.243"
 const string AP_HTF = "15"
 const int AP_HTF_PIV = 2
 const int AP_PIV = 2
